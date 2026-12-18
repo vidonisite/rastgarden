@@ -3,6 +3,16 @@ h2,
 h3 {
   font-family: "Gorditas";
   font-weight: 700;
+  line-height: 30px;
+  overflow-wrap: break-word;
+}
+
+button {
+  background-color: #BBC191;
+  border: none;
+  padding: 15px;
+  border-radius: 15px;
+  font-family: "Gorditas";
 }
 
 h1 {
@@ -42,6 +52,7 @@ h1 {
   width: calc(100vw - 60px);
   height: 500px;
   right: 30px;
+  z-index: 100;;
 }
 
 .noDogsFound {
@@ -74,4 +85,9 @@ h2 {
   border-radius: 40px;
   font-size: 26px;
   font-weight: 700;
+}
+
+.danger-button {
+  background-color: rgba(218, 96, 96, 0.755);
+  margin-top: 10px;
 }

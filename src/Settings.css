@@ -1,0 +1,129 @@
+.settingsCard {
+    background-color: #606c38;
+    color: #ede0d4;
+    border-radius: 40px;
+    padding: 25px;
+    margin: 20px 20px 0 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.cardHeader {
+    font-size: 30px;
+    text-align: left;
+    margin: 0;
+}
+
+.kontoCard {
+    margin: 10px 20px 0 20px;
+}
+
+.settingsLink {
+    display: flex;
+    flex-direction: row;
+    gap: 7px;
+    font-size: 20px;
+    margin: 40px 20px 40px 20px;
+    color: #283618;
+    width: 100vw;
+}
+
+.pil {
+    position: absolute;
+    right: 30px;
+}
+
+.settingsViewport {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.settingsPage {
+    width: 100%;
+    min-height: 100%;
+}
+
+.settingsBehind {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.settingsOverlay {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #F1ECE2;
+    animation: slideIn 0.3s ease forwards;
+}
+
+.settingsOverlayBack {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #F1ECE2;
+    animation: slideBack 0.3s ease forwards;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideBack {
+    from {
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+.userInfoHeader {
+    text-align: left;
+    margin: 20px;
+    color:#606c38;
+}
+
+.userInput {
+    display: block;
+    margin-left: 0;
+    margin-right: auto;
+    margin: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 15px;
+}
+
+.back-button {
+    width: 40px;
+    height: 40px;
+    background-color: #606c38;
+    border: none;
+    border-radius: 30px;
+    padding: 8px;
+}
+
+.settingsTitle {
+    display: flex;
+    align-items: center;
+    gap: 0px;
+    margin: 20px;
+}
+
+.settingsTitle h1 {
+    margin: 0;
+}
